@@ -1,0 +1,17 @@
+{
+    "GW-1": {
+        "giveaway_id": "GW-1",
+        "channel_id": 1342233381899075656,
+        "message_id": 1582180517506195677,
+        "prize": "5 Million Robux",
+        "hosted_by": "<@875953162127835166>",
+        "requirements": "Must be a fatazz mf over 2000 pounds",
+        "winners_count": 5,
+        "end_timestamp": 1798328430,
+        "entries": [],
+        "winners": [],
+        "ended": true,
+        "voided": true,
+        "void_reason": "Cancelled by management"
+    }
+}

@@ -1,0 +1,187 @@
+{
+    "875953162127835166": {
+        "cash": 39,
+        "bank": 3561,
+        "crowns": 2,
+        "businesses": {},
+        "animals": [
+            "Chicken"
+        ],
+        "beast_wins": 1,
+        "beast_loss_streak": 0,
+        "last_daily_ts": 1797381470,
+        "last_work_ts": 1797463573,
+        "last_crime_ts": 1797463579,
+        "last_rob_ts": 0,
+        "last_roulette_ts": 1797455925,
+        "last_blackjack_ts": 1797463588,
+        "last_coinflip_ts": 1797463612,
+        "last_crate_ts": 0,
+        "last_battle_ts": 1797433836,
+        "opponent_cooldowns": {
+            "780550229233106945": 1797383253,
+            "1176891777467293806": 1797433836
+        },
+        "give_window_start": 0,
+        "give_window_sent": 0,
+        "last_eco_active_ts": 1797463612,
+        "last_ai_raid_ts": 0,
+        "daily_quests": {
+            "assigned_ts": 1797442527,
+            "tasks": [
+                {
+                    "type": "beast_wins",
+                    "label": "Win {target} Beast Battles",
+                    "target": 1,
+                    "progress": 0,
+                    "claimed": false
+                },
+                {
+                    "type": "work",
+                    "label": "Complete {target} /work shifts",
+                    "target": 2,
+                    "progress": 0,
+                    "claimed": false
+                },
+                {
+                    "type": "messages",
+                    "label": "Send {target} messages in chat",
+                    "target": 15,
+                    "progress": 15,
+                    "claimed": true
+                }
+            ]
+        }
+    },
+    "780550229233106945": {
+        "cash": 44,
+        "bank": 0,
+        "crowns": 1,
+        "businesses": {},
+        "animals": [
+            "Chicken"
+        ],
+        "beast_wins": 1,
+        "beast_loss_streak": 0,
+        "last_daily_ts": 0,
+        "last_work_ts": 1797382809,
+        "last_crime_ts": 0,
+        "last_rob_ts": 0,
+        "last_roulette_ts": 0,
+        "last_blackjack_ts": 0,
+        "last_coinflip_ts": 0,
+        "last_crate_ts": 0,
+        "last_battle_ts": 1797383253,
+        "opponent_cooldowns": {
+            "875953162127835166": 1797383253
+        },
+        "give_window_start": 0,
+        "give_window_sent": 0,
+        "last_eco_active_ts": 1797383253,
+        "last_ai_raid_ts": 0
+    },
+    "1176891777467293806": {
+        "cash": 0,
+        "bank": 0,
+        "crowns": 0,
+        "businesses": {},
+        "animals": [
+            "Chicken"
+        ],
+        "beast_wins": 0,
+        "beast_loss_streak": 1,
+        "last_daily_ts": 0,
+        "last_work_ts": 0,
+        "last_crime_ts": 0,
+        "last_rob_ts": 0,
+        "last_roulette_ts": 0,
+        "last_blackjack_ts": 0,
+        "last_coinflip_ts": 0,
+        "last_crate_ts": 0,
+        "last_battle_ts": 1797433836,
+        "opponent_cooldowns": {
+            "875953162127835166": 1797433836
+        },
+        "give_window_start": 0,
+        "give_window_sent": 0,
+        "last_eco_active_ts": 1797433836,
+        "last_ai_raid_ts": 0,
+        "daily_quests": {
+            "assigned_ts": 1797447826,
+            "tasks": [
+                {
+                    "type": "crime",
+                    "label": "Attempt {target} /crime heists",
+                    "target": 2,
+                    "progress": 0,
+                    "claimed": false
+                },
+                {
+                    "type": "casino",
+                    "label": "Play {target} Casino games",
+                    "target": 2,
+                    "progress": 0,
+                    "claimed": false
+                },
+                {
+                    "type": "messages",
+                    "label": "Send {target} messages in chat",
+                    "target": 15,
+                    "progress": 4,
+                    "claimed": false
+                }
+            ]
+        }
+    },
+    "727193940159365150": {
+        "cash": 0,
+        "bank": 0,
+        "crowns": 0,
+        "businesses": {},
+        "animals": [
+            "Chicken"
+        ],
+        "beast_wins": 0,
+        "beast_loss_streak": 0,
+        "last_daily_ts": 1797439462,
+        "last_work_ts": 1797455742,
+        "last_crime_ts": 1797455749,
+        "last_rob_ts": 0,
+        "last_roulette_ts": 0,
+        "last_blackjack_ts": 1797455779,
+        "last_coinflip_ts": 0,
+        "last_crate_ts": 0,
+        "last_battle_ts": 0,
+        "opponent_cooldowns": {},
+        "give_window_start": 0,
+        "give_window_sent": 0,
+        "last_eco_active_ts": 1797455779,
+        "last_ai_raid_ts": 0,
+        "daily_quests": {
+            "assigned_ts": 1797443668,
+            "tasks": [
+                {
+                    "type": "work",
+                    "label": "Complete {target} /work shifts",
+                    "target": 2,
+                    "progress": 0,
+                    "claimed": false
+                },
+                {
+                    "type": "messages",
+                    "label": "Send {target} messages in chat",
+                    "target": 15,
+                    "progress": 2,
+                    "claimed": false
+                },
+                {
+                    "type": "casino",
+                    "label": "Play {target} Casino games",
+                    "target": 2,
+                    "progress": 0,
+                    "claimed": false
+                }
+            ]
+        }
+    }
+}

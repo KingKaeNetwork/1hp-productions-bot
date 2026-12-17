@@ -1,0 +1,15 @@
+{
+    "LOA-1797456684": {
+        "user_id": 875953162127835166,
+        "username": "kingcherry_",
+        "reasoning": "Testing",
+        "days": 15,
+        "start_str": "December 20, 2026",
+        "end_str": "January 04, 2027",
+        "start_ts": 1797742800,
+        "end_ts": 1799038800,
+        "status": "denied",
+        "role_applied": false,
+        "reviewed_by": 875953162127835166
+    }
+}

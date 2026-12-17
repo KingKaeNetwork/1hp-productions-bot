@@ -1,0 +1,51 @@
+{
+    "875953162127835166": [
+        {
+            "case_id": 1,
+            "staff_id": 875953162127835166,
+            "staff_name": "kingcherry_",
+            "punishment": "Notice",
+            "reasoning": "fuckin moron",
+            "notes": "testing",
+            "issued_by_id": 875953162127835166,
+            "issued_by_name": "kingcherry_",
+            "issued_at": "2026-12-14 22:43 UTC",
+            "voided": true,
+            "voided_by": "kingcherry_",
+            "void_reason": "Voided by management",
+            "voided_at": "2026-12-14 22:58 UTC"
+        },
+        {
+            "case_id": 3,
+            "staff_id": 875953162127835166,
+            "staff_name": "kingcherry_",
+            "punishment": "Termination",
+            "reasoning": "Testing",
+            "notes": "testing",
+            "issued_by_id": 875953162127835166,
+            "issued_by_name": "kingcherry_",
+            "issued_at": "2026-12-15 05:15 UTC",
+            "voided": true,
+            "voided_by": "kingcherry_",
+            "void_reason": "Voided by management",
+            "voided_at": "2026-12-15 05:15 UTC"
+        }
+    ],
+    "780550229233106945": [
+        {
+            "case_id": 2,
+            "staff_id": 780550229233106945,
+            "staff_name": "twohoppies",
+            "punishment": "Termination",
+            "reasoning": "fatazz",
+            "notes": "testing",
+            "issued_by_id": 875953162127835166,
+            "issued_by_name": "kingcherry_",
+            "issued_at": "2026-12-14 22:44 UTC",
+            "voided": true,
+            "voided_by": "kingcherry_",
+            "void_reason": "Voided by management",
+            "voided_at": "2026-12-14 22:59 UTC"
+        }
+    ]
+}
